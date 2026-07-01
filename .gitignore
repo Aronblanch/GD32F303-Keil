@@ -1,0 +1,21 @@
+# Keil MDK build outputs
+Output/
+
+# Keil user-specific files
+*.uvguix.*
+*.uvoptx
+
+# Build intermediate files
+*.bak
+*.dep
+*.htm
+*.lst
+*.map
+*.d
+*.o
+*.crf
+*.lnp
+
+# Keil generated directories
+Listings/
+Objects/
